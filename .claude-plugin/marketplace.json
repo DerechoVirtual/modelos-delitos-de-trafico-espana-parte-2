@@ -1,0 +1,28 @@
+{
+  "name": "modelos-delitos-de-trafico-espana-parte-2",
+  "owner": {
+    "name": "Derecho Virtual",
+    "url": "https://jurisprudenciator.lexiaipro.org"
+  },
+  "metadata": {
+    "description": "Seguridad vial: 20 formularios revisados el 17-11-2026, cada uno convertido en una skill que lo rellena paso a paso (alcoholemia, negativa a las pruebas, conducción sin permiso, temeraria, velocidad, abandono del lugar del accidente, juicio rápido). Parte 2 de 2: querellas y denuncias, escritos de acusación, escritos de defensa, solicitudes y escritos de trámite. Requiere Jurisprudenciator conectado: sin él las skills no redactan ni verifican nada.",
+    "version": "1.0.0"
+  },
+  "plugins": [
+    {
+      "name": "modelos-delitos-de-trafico-espana-parte-2",
+      "source": "./",
+      "description": "Seguridad vial: 20 formularios revisados el 17-11-2026, cada uno convertido en una skill que lo rellena paso a paso (alcoholemia, negativa a las pruebas, conducción sin permiso, temeraria, velocidad, abandono del lugar del accidente, juicio rápido). Parte 2 de 2: querellas y denuncias, escritos de acusación, escritos de defensa, solicitudes y escritos de trámite. Requiere Jurisprudenciator conectado: sin él las skills no redactan ni verifican nada.",
+      "version": "1.0.0",
+      "category": "legal",
+      "keywords": [
+        "jurisprudenciator",
+        "legal",
+        "españa",
+        "formularios",
+        "modelos",
+        "seguridad-vial"
+      ]
+    }
+  ]
+}
